@@ -1,0 +1,57 @@
+{
+    "solution_brief": {
+        "problem": "Cities struggle to monitor road damage and bus lane obstructions due to the high cost of manual inspections and physical IoT sensor networks, while existing transit bus cameras go underutilized.",
+        "solution": "A hardware-agnostic, software-only SaaS platform that repurposes pre-existing public transit dashcam feeds and GPS logs into active, mobile urban intelligence sensors using computer vision.",
+        "best_solution": "StreetPulse AI",
+        "how_it_works": [
+            "Transit agencies upload standard bus dashcam MP4 video and GPX GPS logs (either via batch-upload or cellular transit).",
+            "A FastAPI backend runs YOLOv8 to detect potholes, lane blockages, and hazards, automatically matching frame timestamps to GPS coordinates while blurring private faces/license plates.",
+            "An interactive Mapbox GIS dashboard plots geolocated hazard pins with visual cropped proof for Public Works crews to verify and convert to maintenance work orders."
+        ],
+        "prototype_tools": {
+            "ai_llm": [
+                "YOLOv8 (for object detection of potholes and lane blockages)"
+            ],
+            "research": [
+                "GTFS (General Transit Feed Specification) standards",
+                "RoadDamageDataset",
+                "COCO Dataset"
+            ],
+            "backend": [
+                "Python",
+                "FastAPI",
+                "OpenCV",
+                "PyTorch"
+            ],
+            "frontend": [
+                "React.js",
+                "Tailwind CSS",
+                "Mapbox GL JS"
+            ],
+            "database": [
+                "PostgreSQL",
+                "PostGIS (spatial database extension)"
+            ],
+            "infrastructure": [
+                "Docker",
+                "Docker Compose"
+            ],
+            "deployment": [
+                "AWS EC2 (GPU-backed g4dn.xlarge)",
+                "AWS S3 (video/image storage)"
+            ]
+        },
+        "why_this_solution": "It requires zero new hardware installations, dramatically lowering municipal deployment barriers. It offers an incredibly visual, high-impact GIS dashboard demo that is perfect for winning a hackathon.",
+        "expected_impact": "Reduces public works infrastructure detection-to-repair times by up to 70% and maintains clear transit lanes without adding any new physical smart-city infrastructure costs."
+    },
+    "human_approval": {
+        "decision": "PENDING",
+        "approval_message": "Review the solution brief and approve or reject the proposed solution."
+    },
+    "_metadata": {
+        "agent": "Solution Brief Agent",
+        "model_used": "gemini-3.5-flash",
+        "input": "Evaluation Report + Innovation Report",
+        "purpose": "Concise human-readable solution summary"
+    }
+}

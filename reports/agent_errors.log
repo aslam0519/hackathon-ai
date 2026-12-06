@@ -1,0 +1,66 @@
+
+======================================================================
+AGENT: researchers/gemini_researcher.py
+Traceback (most recent call last):
+  File "C:\Users\aslam\hackathon-ai\researchers/gemini_researcher.py", line 76, in <module>
+    print("\n\U0001f50d Gemini is researching...\n")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\aslam\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f50d' in position 2: character maps to <undefined>
+
+======================================================================
+AGENT: evaluation/evaluation_agent.py
+Traceback (most recent call last):
+  File "C:\Users\aslam\hackathon-ai\evaluation/evaluation_agent.py", line 717, in <module>
+    print("\U0001f4ca HACKATHON EVALUATION AGENT")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\aslam\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f4ca' in position 0: character maps to <undefined>
+
+======================================================================
+AGENT: solution_brief/solution_brief_agent.py
+Traceback (most recent call last):
+  File "C:\Users\aslam\hackathon-ai\solution_brief/solution_brief_agent.py", line 724, in <module>
+    print("\U0001f4dd HACKATHON SOLUTION BRIEF AGENT")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\aslam\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f4dd' in position 0: character maps to <undefined>
+
+======================================================================
+AGENT: revision/revision_agent.py
+Traceback (most recent call last):
+  File "C:\Users\aslam\hackathon-ai\revision/revision_agent.py", line 747, in <module>
+    print("\U0001f504 HACKATHON REVISION AGENT")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\aslam\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f504' in position 0: character maps to <undefined>
+
+======================================================================
+AGENT: evaluation/evaluation_agent.py
+Traceback (most recent call last):
+  File "C:\Users\aslam\hackathon-ai\evaluation/evaluation_agent.py", line 717, in <module>
+    print("\U0001f4ca HACKATHON EVALUATION AGENT")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\aslam\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f4ca' in position 0: character maps to <undefined>
+
+======================================================================
+AGENT: solution_brief/solution_brief_agent.py
+Traceback (most recent call last):
+  File "C:\Users\aslam\hackathon-ai\solution_brief/solution_brief_agent.py", line 724, in <module>
+    print("\U0001f4dd HACKATHON SOLUTION BRIEF AGENT")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\aslam\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f4dd' in position 0: character maps to <undefined>

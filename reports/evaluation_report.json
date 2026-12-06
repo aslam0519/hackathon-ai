@@ -1,0 +1,268 @@
+{
+    "evaluation_criteria": {
+        "problem_severity_weight": 15,
+        "innovation_weight": 15,
+        "technical_feasibility_weight": 15,
+        "user_value_weight": 15,
+        "market_potential_weight": 10,
+        "prototype_feasibility_weight": 10,
+        "differentiation_weight": 10,
+        "scalability_weight": 5,
+        "security_weight": 2.5,
+        "demo_potential_weight": 2.5
+    },
+    "idea_evaluations": [
+        {
+            "idea_name": "StreetPulse AI",
+            "problem_severity": 9,
+            "innovation": 9,
+            "technical_feasibility": 8,
+            "user_value": 9,
+            "market_potential": 8,
+            "prototype_feasibility": 9,
+            "differentiation": 8,
+            "scalability": 8,
+            "security": 7,
+            "demo_potential": 9,
+            "weighted_score": 85.5,
+            "biggest_strength": "Transforms existing municipal transit infrastructure into dynamic, passive inspection probes without requiring the deployment of expensive, custom IoT hardware across the city.",
+            "biggest_weakness": "Requires crossing institutional boundaries between distinct municipal silos (Transit Operations and Public Works) which often have mismatched IT security systems and data governance.",
+            "technical_risks": [
+                "Poor spatial accuracy when correlating video frame timestamps with standard 1Hz GPS trackers, especially at higher driving speeds.",
+                "High video compression artifacts and severe lens vibration from standard bus dashcams reducing computer vision model confidence."
+            ],
+            "market_risks": [
+                "Long, slow public procurement cycles typical of municipal public works and transit authorities.",
+                "Political blowback from driver unions resisting continuous forward-facing video analysis under the suspicion of driver surveillance."
+            ],
+            "failure_reasons": [
+                "The legal and bureaucratic complexity of sharing raw transit video feeds containing license plates and civilian faces with other city departments stops pilots before they begin.",
+                "Operational costs of continuous cloud-based GPU video inference exceeding the budget savings of manual road inspections."
+            ],
+            "improvements": [
+                "Implement an automated, on-device or entry-pipeline local privacy filter that auto-blurs faces and license plates before processing or storage.",
+                "Introduce a 'vibration correction' spatial-smoothing algorithm to stabilize raw dashcam footage."
+            ]
+        },
+        {
+            "idea_name": "FleetSight Smart-Enforcer",
+            "problem_severity": 8,
+            "innovation": 8,
+            "technical_feasibility": 7,
+            "user_value": 8,
+            "market_potential": 8,
+            "prototype_feasibility": 8,
+            "differentiation": 8,
+            "scalability": 7,
+            "security": 7,
+            "demo_potential": 9,
+            "weighted_score": 78.0,
+            "biggest_strength": "Drastically reduces barrier to entry and deployment time by using standard consumer tablets instead of expensive, permanently-wired legacy transit hardware.",
+            "biggest_weakness": "Consumer tablets mounted behind windshields are prone to rapid thermal shutdowns under direct sunlight and high-vibration wear.",
+            "technical_risks": [
+                "Continuous on-device YOLO execution causing severe thermal throttling or device failure on hot days.",
+                "Lens focus drifting due to the relentless vibration of diesel transit bus windshield mounts."
+            ],
+            "market_risks": [
+                "Courts refusing to accept civil infraction citations derived from uncalibrated consumer-grade mobile tablet cameras.",
+                "High rates of physical theft or vandalism of visible high-end tablets left in vehicle cabs."
+            ],
+            "failure_reasons": [
+                "Legal departments blocking enforcement deployments because tablet cameras fail to meet strict state/municipal standards for automated enforcement certification."
+            ],
+            "improvements": [
+                "Switch to a ruggedized industrial edge-camera housing rather than a standard consumer tablet to survive vehicle environments.",
+                "Create a dual-mode system that acts primarily as a driver safety aid to ease institutional acceptance, with enforcement as a secondary module."
+            ]
+        },
+        {
+            "idea_name": "SafeStop Mobile Auditor",
+            "problem_severity": 8,
+            "innovation": 8,
+            "technical_feasibility": 6,
+            "user_value": 8,
+            "market_potential": 7,
+            "prototype_feasibility": 7,
+            "differentiation": 9,
+            "scalability": 8,
+            "security": 6,
+            "demo_potential": 8,
+            "weighted_score": 75.5,
+            "biggest_strength": "Directly tackles high-liability ADA compliance issues and safety blindspots at thousands of remote physical bus stops with automated visual auditing.",
+            "biggest_weakness": "Extremely difficult to reliably audit stop-pads because boarding passenger flows frequently block the camera’s view during the dwell time.",
+            "technical_risks": [
+                "Vast majority of pre-installed passenger door cameras are angled directly downwards to monitor boarding passengers, making them useless for wide-angle curb-side infrastructure audits.",
+                "Extreme lighting differences (shadows, headlights, nighttime runs) producing highly unreliable outdoor CV classification."
+            ],
+            "market_risks": [
+                "Niche buyer profile (Accessibility Coordinators) with small budgets compared to larger highway/pavement maintenance funds.",
+                "Pushback from civil liberties groups regarding high-angle external door cameras recording detailed profiles of citizens boarding the bus."
+            ],
+            "failure_reasons": [
+                "Camera feed occlusion by boarding passengers and erratic curb-parking alignments prevent the system from getting clean, actionable visual frames of the bus stop pads.",
+                "Heavy dependency on specialized training datasets for physical bus stop conditions that do not exist publicly."
+            ],
+            "improvements": [
+                "Incorporate a historical frame-stitching algorithm that compiles visual data from multiple bus arrivals over a week to bypass passenger occlusion.",
+                "Build pre-defined integrations with municipal GIS and maintenance ticketers like Cityworks to automate remediation."
+            ]
+        },
+        {
+            "idea_name": "HeadwayFlow Agent",
+            "problem_severity": 7,
+            "innovation": 6,
+            "technical_feasibility": 9,
+            "user_value": 8,
+            "market_potential": 6,
+            "prototype_feasibility": 9,
+            "differentiation": 6,
+            "scalability": 8,
+            "security": 8,
+            "demo_potential": 7,
+            "weighted_score": 73.8,
+            "biggest_strength": "Exceptionally high technical and prototype feasibility, utilizing clean open-source standard GTFS-RT datasets requiring zero proprietary hardware.",
+            "biggest_weakness": "Lacks compelling novelty; headway bunching tools are already integrated into major CAD/AVL suites like Optibus, Swiftly, and Clever Devices.",
+            "technical_risks": [
+                "Erratic, delayed, or missing GTFS-RT polling feeds from small-to-midsize transit agencies.",
+                "Predictive models failing during erratic detours or major weather events when schedule adherence breaks down completely."
+            ],
+            "market_risks": [
+                "Operators ignoring micro-intervention recommendations because they conflict with their official union-negotiated shift sheets.",
+                "Lack of a clear visual value proposition for city planners who don't directly handle minute-to-minute dispatch."
+            ],
+            "failure_reasons": [
+                "Drivers refuse to use a separate SMS/web platform for dispatch instructions when they already use a primary integrated dispatch radio console.",
+                "Low product differentiation in a saturated transit-tech marketplace dominated by venture-backed incumbents."
+            ],
+            "improvements": [
+                "Embed predictive modeling that accounts for real-world historical road construction and traffic signals rather than just spatial transit distance.",
+                "Provide simple API exports that inject intervention recommendations directly into existing legacy onboard computer displays."
+            ]
+        },
+        {
+            "idea_name": "EcoEmission-Mapper",
+            "problem_severity": 6,
+            "innovation": 8,
+            "technical_feasibility": 6,
+            "user_value": 6,
+            "market_potential": 5,
+            "prototype_feasibility": 7,
+            "differentiation": 7,
+            "scalability": 8,
+            "security": 9,
+            "demo_potential": 7,
+            "weighted_score": 66.0,
+            "biggest_strength": "Creates a highly detailed, synthetic urban pollution index without requiring the capital expense of purchasing and maintaining thousands of real physical chemical sensors.",
+            "biggest_weakness": "Synthetic models and mathematical estimates are rarely accepted by environmental regulatory agencies as credible proof for policy change or enforcement.",
+            "technical_risks": [
+                "Requires high-resolution passenger weight telemetry (APC), which is notoriously inaccurate, uncalibrated, or missing in mid-to-small transit fleets.",
+                "High sensitivity of synthetic emission equations to slight, unmeasured vehicle maintenance anomalies (e.g., dirty air filters, low tire pressure)."
+            ],
+            "market_risks": [
+                "Low commercial urgency; municipal environmental departments have minimal budgets and lack enforcement authority over traffic patterns.",
+                "Skepticism from sustainability planners regarding the validity of calculated emissions vs actual physical readings."
+            ],
+            "failure_reasons": [
+                "Environmental protection departments reject the calculated telemetry in favor of cheap static physical sensor grids that offer actual localized chemical analysis."
+            ],
+            "improvements": [
+                "Calibrate synthetic calculations against a small control group of buses equipped with real physical tailpipe emission sensors to prove mathematically certified accuracy.",
+                "Re-orient the tool as a scenario planning simulator for fleet electrification rather than real-time emission monitoring."
+            ]
+        }
+    ],
+    "ranking": [
+        {
+            "rank": 1,
+            "idea_name": "StreetPulse AI",
+            "score": 85.5,
+            "reason": "StreetPulse AI represents the strongest balance of innovation, commercial potential, and hackathon presentation value. By transforming passive onboard cameras into active smart-city spatial sensors via a software-only layer, it avoids costly hardware installations and addresses a clear pain point for cash-strapped municipalities."
+        },
+        {
+            "rank": 2,
+            "idea_name": "FleetSight Smart-Enforcer",
+            "score": 78.0,
+            "reason": "An exceptionally practical approach that solves the hardware deployment hurdle. Although it carries thermal and regulatory risks, the lower installation barrier of consumer tablets makes it highly appealing for small-to-mid market cities."
+        },
+        {
+            "rank": 3,
+            "idea_name": "SafeStop Mobile Auditor",
+            "score": 75.5,
+            "reason": "Targets a high-value compliance niche (ADA physical stop auditing) with clear liability reduction benefits. The technical difficulty of dealing with boarding passenger occlusions and camera angles slightly holds it back from taking the top spot."
+        }
+    ],
+    "red_team_analysis": [
+        {
+            "idea_name": "StreetPulse AI",
+            "attack": "Standard bus security cameras are angled downwards to capture immediate bumpers or passengers, making them useless for distant street-sign recognition. Furthermore, municipal transit agencies have separate IT structures from Public Works and cannot easily share real-time feeds without violating privacy ordinances.",
+            "risk": "Inability to legally access or technically leverage pre-installed security cameras for general city asset inspections.",
+            "severity": "High",
+            "mitigation": "Target historical batch uploads of dashcam footage during depot parking rather than real-time feeds, and pass all video frames through a strict local PII anonymization pipeline before the database ingests them."
+        },
+        {
+            "idea_name": "FleetSight Smart-Enforcer",
+            "attack": "Commercial tablets mounted behind bus windshields will suffer rapid heat-related battery expansion and shut down continuously in direct summer sunlight. Uncalibrated tablet cameras will not hold up in court for automated transit lane enforcement.",
+            "risk": "System downtime due to hardware vulnerability and legal invalidation of citations.",
+            "severity": "High",
+            "mitigation": "Deploy ruggedized industrial edge-AI cameras with internal heat sinks rather than standard tablets, and orient the product toward internal transit route obstacle tracking rather than legal automated policing."
+        },
+        {
+            "idea_name": "SafeStop Mobile Auditor",
+            "attack": "During typical bus stops, boarding passengers crowd the doors and completely block the camera's view of the boarding pad, making automated visual inspections of the physical stop surface impossible during normal runs.",
+            "risk": "High rates of missed or incomplete audits due to physical passenger occlusion.",
+            "severity": "Medium",
+            "mitigation": "Extract and stitch visual data captured during the fraction of a second before the passenger doors fully open or immediately after they close and the bus begins pull-away maneuvers."
+        }
+    ],
+    "best_solution": {
+        "name": "StreetPulse AI",
+        "score": 85.5,
+        "why_it_won": "It solves a high-cost municipal problem (infrastructure maintenance) by unlocking the latent value of existing assets (onboard bus video feeds). This software-only, hardware-agnostic SaaS approach eliminates the cost of deploying static smart-city sensors, providing immediate financial and operational value to mid-market cities.",
+        "user_value": "Enables cash-strapped public works crews to receive automated, geolocated road maintenance reports (potholes, missing signs, lane obstructions) within hours instead of waiting weeks for citizens to file reports or sending out manual scout vehicles.",
+        "innovation": "Repurposes standard security-focused transit video feeds to perform double-duty as continuous, mobile city inspection probes without requiring any new physical sensor installations on transit vehicles.",
+        "competitive_advantage": "Unlike hardware-locked competitors (like Hayden AI or Safe Fleet) which require proprietary, expensive edge devices, StreetPulse AI uses cloud/edge-based software processing to ingest standard MP4 formats and sync them with GPS track files, resulting in significantly lower deployment costs.",
+        "technical_feasibility": "The core machine learning pipeline relies on established object detection frameworks (YOLOv8) and spatial mapping libraries (PostGIS and Mapbox GL JS) which are highly mature, well-documented, and ready for rapid developer integration.",
+        "hackathon_fit": "Highly suited for a hackathon. It allows developers to build a visually striking, interactive Mapbox dashboard showing transit lines and simulated pins popping up as a mock video is uploaded, providing an impressive and intuitive 'wow-factor' for judges.",
+        "mvp_features": [
+            "Drag-and-drop web portal for uploading raw dashcam MP4 video and accompanying GPX GPS telemetry files.",
+            "FastAPI backend pipeline that splits incoming video files, aligns frame timestamps with GPX tracks, and extracts frames at 1-second intervals.",
+            "YOLOv8 computer vision model running on the backend to detect potholes, construction cones, and road obstructions.",
+            "An interactive Mapbox GIS dashboard showing standard municipal transit routes overlaid with color-coded pins representing newly detected road hazards.",
+            "A visual validation panel displaying zoomed image crops of the detected hazards along with model confidence scores and exact GPS coordinates."
+        ],
+        "not_in_mvp": [
+            "Real-time cellular live-streaming from active transit vehicles.",
+            "Automated integration with municipal work order systems (like Salesforce, Maximo, or Cityworks).",
+            "High-accuracy camera vibration auto-stabilization systems.",
+            "Sophisticated on-edge containerized deployments for onboard bus hardware."
+        ],
+        "major_risks": [
+            "Severe privacy regulations (such as GDPR or local municipal laws) banning the collection and storage of citizen faces and license plates.",
+            "High spatial coordinate drift if vehicle GPS trackers lose satellite lock in urban canyons while the video continues recording."
+        ],
+        "risk_mitigation": [
+            "Build an integrated, automated pre-processing step using lightweight YOLO face/license-plate detectors to crop or blur all non-infrastructure sensitive regions before files are saved to the spatial database.",
+            "Implement a spatial map-matching algorithm that snaps raw GPS tracks directly to known GIS transit route vectors, compensating for urban-canyon drift."
+        ]
+    },
+    "judge_perspective": {
+        "innovation_score": 9.0,
+        "technical_score": 8.5,
+        "impact_score": 9.0,
+        "demo_score": 9.5,
+        "overall_impression": "A phenomenal municipal-tech solution that turns passive public fleets into continuous urban visual sensors. By targeting a software-only, hardware-agnostic ingestion pipeline, StreetPulse AI side-steps the physical deployment bottle-necks that kill most smart-city initiatives. It is highly viable, represents a clear business case, and delivers an outstanding, highly visual live-demonstration for the hackathon stage.",
+        "judge_questions": [
+            "How does the system reconcile spatial offset errors if the GPS antenna is on the rear roof of the bus while the camera is on the front windshield?",
+            "What measures are taken to ensure the platform does not store or process PII like pedestrian faces and private license plates, ensuring compliance with local privacy laws?",
+            "How do you handle poor weather conditions, rain on the windshield, or night-time operations where dashcam visibility is severely degraded?",
+            "What is the projected cost of cloud-based GPU video inference processing, and does it realistically undercut the manual inspection budgets of smaller cities?",
+            "Who owns the video feed data, and what municipal regulatory policies must be overcome to share raw transit agency recordings with public works databases?"
+        ]
+    },
+    "_metadata": {
+        "agent": "Evaluation Agent",
+        "model_used": "gemini-3.5-flash",
+        "input": "Innovation Report",
+        "evaluation_type": "Multi-factor hackathon evaluation"
+    }
+}
